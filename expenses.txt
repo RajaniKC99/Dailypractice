@@ -1,0 +1,4 @@
+Food 8000
+Health 3000
+Education 10000
+Other 10000

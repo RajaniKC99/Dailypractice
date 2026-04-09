@@ -1,0 +1,15 @@
+Name: Rajani
+Marks: [89]
+Average: 89.00
+Grade: None
+------------------------------
+Name: Rajani
+Marks: [78]
+Average: 78.00
+Grade: C
+------------------------------
+Name: Rajani
+Marks: [67, 97, 98, 90, 56]
+Average: 81.60
+Grade: B
+------------------------------
