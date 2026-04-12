@@ -1,4 +1,6 @@
 # PYTHON PATTERNS
+
+
 # 1. Right angled triangle
 for i in range(1, 7):
     print("* "*i)
